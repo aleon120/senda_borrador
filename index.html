@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senda Consultores</title>
+<meta name="description" content="Senda Consultores: conectamos personas, ideas y oportunidades.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css?v=3">
+<link rel="stylesheet" href="css/inicio.css?v=3">
+<link rel="stylesheet" href="css/comun.css?v=3">
+</head>
+<body class="inicio">
+<header class="cabecera">
+  <a href="index.html"><img class="logo" src="img/logo.png" alt="Senda Consultores"></a>
+  <button class="boton-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu">
+    <a class="actual" href="index.html">Inicio</a>
+    <a href="#quienes-somos">Nosotros</a>
+    <a href="licitaciones.php">Ley de Presupuestos</a>
+    <a href="https://sendaconsultores.cl/webmail">Webmail</a>
+    <a href="https://gestion.sendaprofesionales.cl/" target="_blank" rel="noopener">Gestión</a>
+    <a href="contacto.php">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section class="portada" aria-label="Portada">
+  <div class="diapo activa" style="background-image:url('img/fondo-1.jpg'),linear-gradient(120deg,#8b8f8a,#c58d63)">
+    <h1>Conectamos personas, ideas <em>y oportunidades.</em></h1>
+  </div>
+  <div class="diapo" style="background-image:url('img/fondo-2.jpg'),linear-gradient(120deg,#b9ad8f,#5f8f8c)">
+    <h2>Desarrollamos capacidades <em>para innovar y emprender.</em></h2>
+  </div>
+  <div class="diapo" style="background-image:url('img/fondo-3.jpg'),linear-gradient(120deg,#35757c,#8f9a45)">
+    <h2>Trabajamos junto <em>a las comunidades.</em></h2>
+  </div>
+  <div class="accion">
+    <p>Creamos metodologías de intervención socio productiva, basadas en la experiencia y el aprendizaje práctico.</p>
+    <a href="contacto.php">Conversemos</a>
+  </div>
+  <div class="puntos"></div>
+</section>
+
+<section class="confianza">
+  <h2>Trabajamos con</h2>
+  <div class="cinta"><div class="pista"><ul><li>FOSIS</li><li>SERCOTEC</li><li>Emprendedores</li><li>Pymes</li><li>Comunidades</li></ul><ul aria-hidden="true"><li>FOSIS</li><li>SERCOTEC</li><li>Emprendedores</li><li>Pymes</li><li>Comunidades</li></ul></div></div>
+</section>
+
+<section class="cifras">
+  <p><strong>29</strong> Años de experiencia</p>
+  <p><strong>2</strong> Instituciones del Estado: FOSIS y SERCOTEC</p>
+</section>
+
+<section id="quienes-somos" class="quienes">
+  <div>
+    <h2>Quiénes somos</h2>
+    <p class="bajada">Somos una organización de profesionales, prestadora de servicios y consultoría, cuya misión es "Constituirse en una Organización legitimada ante la institucionalidad pública y privada en materias de desarrollo e innovación de metodologías de intervención socio productivas". Durante sus 29 años de experiencia, Senda ha sido capaz de constituir equipos de trabajo multidisciplinarios, provenientes de diferentes áreas del quehacer socio productivo, con el objetivo de crear nuevas metodologías de intervención significativas, con una estructura basada en la experiencia y el aprendizaje práctico. Enfocamos nuestra labor en el desarrollo de las personas que forman parte de la comunidad.</p>
+  </div>
+  <ul>
+    <li class="lima"><h3>Misión</h3><p>Aportar soluciones reales a las necesidades de las pymes en la gestión de sus negocios, impulsando su crecimiento y beneficio empresarial.</p></li>
+    <li class="turquesa"><h3>Visión</h3><p>Ser un referente para nuestros clientes por la calidad de nuestros servicios, vinculación a sus objetivos, compromiso y resolución profesional de sus necesidades.</p></li>
+    <li class="gris"><h3>Valores</h3><p>Nuestros valores son Honestidad, Compromiso, Experiencia, Profesionalismo, Aprendizaje continuo, Innovación, Trabajo en equipo y Transparencia.</p></li>
+    <li class="azul"><h3>Objetivos</h3><p>Confianza de nuestros clientes a través de soluciones creativas y eficientes, impulsando calidad y crecimiento mediante la capacitación, evaluación y motivación de nuestro equipo.</p></li>
+  </ul>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="columnas">
+    <div>
+      <img class="logo" src="img/logo.png" alt="Senda Consultores">
+      <p>Desarrollo e innovación socio productiva</p>
+    </div>
+    <div>
+      <h3>Transparencia</h3>
+      <a href="licitaciones.php?seccion=fosis">Proyectos FOSIS</a>
+      <a href="licitaciones.php?seccion=sercotec">Proyectos SERCOTEC</a>
+      <a href="licitaciones.php?seccion=estados-financieros">Estados Financieros</a>
+    </div>
+    <div>
+      <h3>Empresa</h3>
+      <a href="#quienes-somos">Sobre nosotros</a>
+      <a href="https://sendaconsultores.cl/webmail">Webmail</a>
+      <a href="https://gestion.sendaprofesionales.cl/" target="_blank" rel="noopener">Gestión</a>
+      <a href="contacto.php">Contacto</a>
+    </div>
+  </div>
+  <p class="derechos">© 2026 Senda Consultores. Todos los derechos reservados.</p>
+</footer>
+
+<script src="js/sitio.js"></script>
+<script>
+const cabecera = document.querySelector('.cabecera');
+const fijar = () => cabecera.classList.toggle('solida', scrollY > 40);
+addEventListener('scroll', fijar, {passive: true});
+fijar();
+</script>
+</body>
+</html>

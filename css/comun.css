@@ -1,0 +1,29 @@
+/* Compartido por las tres páginas: pie, y menú de las páginas interiores */
+body:not(.inicio) nav{font-family:Montserrat,Arial,sans-serif;font-size:.82rem;font-weight:500;text-transform:uppercase;letter-spacing:.04em;gap:clamp(14px,2vw,32px)}
+body:not(.inicio) nav a:hover,body:not(.inicio) nav .actual{color:#1f5752}
+body:not(.inicio) nav .actual{border-bottom:2px solid #bac53b}
+
+.pie{background:#1f5752;color:#fff;text-align:left;padding:72px 6vw 32px;font-family:Montserrat,Arial,sans-serif}
+.columnas{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;max-width:1200px;margin:0 auto 48px}
+.pie .logo{width:180px;background:#fff;border-radius:8px;padding:6px 10px;margin-bottom:18px}
+.pie h3{color:#bac53b;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;margin-bottom:18px}
+.pie a{display:block;text-decoration:none;margin-bottom:12px;font-size:.9rem}
+.pie a:hover{color:#bac53b}
+.derechos{border-top:1px solid rgba(255,255,255,.15);padding-top:28px;text-align:center;font-size:.85rem}
+
+@media (max-width:980px){
+  body:not(.inicio) .boton-menu{display:block}
+  body:not(.inicio) nav{display:none;width:100%;flex-direction:column;gap:0;padding-top:8px}
+  body:not(.inicio) nav.abierto{display:flex}
+  body:not(.inicio) nav .actual{border:0}
+}
+@media (max-width:760px){.columnas{grid-template-columns:1fr}}
+
+:root{--oscuro:#1b7f91;--crema:#f2fafb}
+.pie{background:#1b7f91}
+.pie h3,.pie a:hover,.cifras strong{color:#e4ef6a}
+.confianza{background:#def2f5}
+.inicio .diapo::after{background:linear-gradient(rgba(8,70,88,.5),rgba(8,70,88,.72))}
+.accion a{background:rgba(27,127,145,.85)}
+body:not(.inicio) nav a:hover,body:not(.inicio) nav .actual{color:#1b7f91}
+main.contacto button{background:#1b7f91}
