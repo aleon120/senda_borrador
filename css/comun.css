@@ -27,3 +27,4 @@ body:not(.inicio) nav .actual{border-bottom:2px solid #bac53b}
 .accion a{background:rgba(27,127,145,.85)}
 body:not(.inicio) nav a:hover,body:not(.inicio) nav .actual{color:#1b7f91}
 main.contacto button{background:#1b7f91}
+@media (max-width:1150px){body .cabecera nav{gap:14px;font-size:.76rem;letter-spacing:0}}

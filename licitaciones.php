@@ -35,6 +35,7 @@ $actual = $secciones[$clave] ?? null;
     <a class="actual" href="licitaciones.php">Ley de Presupuestos</a>
     <a href="https://sendaconsultores.cl/webmail">Webmail</a>
     <a href="https://gestion.sendaprofesionales.cl/" target="_blank" rel="noopener">Gestión</a>
+    <a href="galeria.php">Galería</a>
     <a href="contacto.php">Contacto</a>
   </nav>
 </header>
@@ -100,9 +101,10 @@ $actual = $secciones[$clave] ?? null;
     </div>
     <div>
       <h3>Empresa</h3>
-      <a href="index.html#quienes-somos">Sobre nosotros</a>
+      <a href="#quienes-somos">Sobre nosotros</a>
       <a href="https://sendaconsultores.cl/webmail">Webmail</a>
       <a href="https://gestion.sendaprofesionales.cl/" target="_blank" rel="noopener">Gestión</a>
+      <a href="galeria.php">Galería</a>
       <a href="contacto.php">Contacto</a>
     </div>
   </div>

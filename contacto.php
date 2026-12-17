@@ -70,6 +70,7 @@ $h = fn($v) => htmlspecialchars($v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
     <a href="licitaciones.php">Ley de Presupuestos</a>
     <a href="https://sendaconsultores.cl/webmail">Webmail</a>
     <a href="https://gestion.sendaprofesionales.cl/" target="_blank" rel="noopener">Gestión</a>
+    <a href="galeria.php">Galería</a>
     <a class="actual" href="contacto.php">Contacto</a>
   </nav>
 </header>
@@ -108,9 +109,10 @@ $h = fn($v) => htmlspecialchars($v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
     </div>
     <div>
       <h3>Empresa</h3>
-      <a href="index.html#quienes-somos">Sobre nosotros</a>
+      <a href="#quienes-somos">Sobre nosotros</a>
       <a href="https://sendaconsultores.cl/webmail">Webmail</a>
       <a href="https://gestion.sendaprofesionales.cl/" target="_blank" rel="noopener">Gestión</a>
+      <a href="galeria.php">Galería</a>
       <a href="contacto.php">Contacto</a>
     </div>
   </div>
